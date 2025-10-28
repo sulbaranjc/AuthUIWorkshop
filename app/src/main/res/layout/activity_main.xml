@@ -104,13 +104,15 @@
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnSignIn"
                 android:layout_width="match_parent"
-                android:layout_height="48dp"
+                android:layout_height="56dp"
                 android:layout_marginTop="16dp"
                 android:text="Sign In"
+                android:textColor="#FFFFFF"
                 android:textAllCaps="false"
                 android:textStyle="bold"
+                android:textSize="16sp"
                 app:cornerRadius="12dp"
-                app:backgroundTint="@color/button_black"/>
+                app:backgroundTint="#4285F4"/>
 
             <TextView
                 android:id="@+id/tvOr"
@@ -131,9 +133,6 @@
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnFacebook"
                     style="@style/Widget.Auth.FacebookButton"
-                    app:icon="@drawable/ic_facebook"
-                    app:iconGravity="textStart"
-                    app:iconTint="@color/facebook_text"
                     android:layout_width="0dp"
                     android:layout_height="44dp"
                     android:layout_weight="1"
@@ -146,8 +145,6 @@
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnGoogle"
                     style="@style/Widget.Auth.GoogleButton"
-                    app:icon="@drawable/ic_google"
-                    app:iconGravity="textStart"
                     android:layout_width="0dp"
                     android:layout_height="44dp"
                     android:layout_weight="1"
