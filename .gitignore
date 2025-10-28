@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+/build/
+**/build/
+
+# Local configuration
+local.properties
+
+# IntelliJ
+.idea/
+*.iml
+
+# Android Studio
+.capture/
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+*.kotlin_module
+
+# Temporary
+*.log
+
+# Misc
+.DS_Store
+
+# Keystore
+*.jks
+
+# Generated files
+app/build/
+
+# Android Studio specific
+.gradle/
+*/.gradle/
+
+# Mac
+.DS_Store
+
+# Node
+node_modules/
+
